@@ -1,0 +1,264 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fa;
+}
+
+.shopsphere-navbar {
+  background-color: #172337;
+  padding: 14px 0;
+}
+
+.navbar-search {
+  width: 45%;
+}
+
+.navbar-search input {
+  border-radius: 5px 0 0 5px;
+}
+
+.navbar-search button {
+  border-radius: 0 5px 5px 0;
+}
+
+.category-section {
+  background-color: white;
+  padding: 25px 0 10px;
+}
+
+.category-card {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category-card i {
+  font-size: 30px;
+  color: #2874f0;
+}
+
+.category-card p {
+  margin-top: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.hero-section {
+  min-height: 350px;
+  background: linear-gradient(110deg, #172337, #2874f0);
+  display: flex;
+  align-items: center;
+  color: white;
+  padding: 50px 0;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.shopsphere-footer {
+  background-color: #172337;
+  color: white;
+  padding: 35px 0;
+  margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+  .navbar-search {
+    width: 100%;
+    margin: 15px 0;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+}
+
+
+
+/* Authentication pages */
+
+.auth-page {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  padding: 50px 0;
+  background: #f5f7fa;
+}
+
+.auth-card {
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.auth-card .form-control {
+  min-height: 45px;
+  border-radius: 7px;
+}
+
+.auth-card .form-control:focus {
+  border-color: #2874f0;
+  box-shadow: 0 0 0 0.2rem rgba(40, 116, 240, 0.12);
+}
+
+.auth-card button {
+  border-radius: 7px;
+  font-weight: 600;
+}
+
+
+.cart-nav-link {
+  display: flex;
+  align-items: center;
+}
+
+.cart-icon-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.cart-count-badge {
+  position: absolute;
+  top: -10px;
+  right: -12px;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  border-radius: 50px;
+  background: #ff6161;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #172337;
+}
+
+.cart-item-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.cart-product-image {
+  height: 130px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.cart-product-image img {
+  max-width: 100%;
+  max-height: 110px;
+  object-fit: contain;
+}
+
+.quantity-control {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #dee2e6;
+  border-radius: 7px;
+  padding: 4px;
+  gap: 5px;
+}
+
+.quantity-control button {
+  min-width: 32px;
+}
+
+.cart-summary-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 20px;
+}
+
+.empty-cart {
+  background: white;
+  border-radius: 15px;
+  padding: 65px 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+@media (max-width: 576px) {
+  .cart-product-image {
+    height: 100px;
+  }
+
+  .cart-product-image img {
+    max-height: 85px;
+  }
+}
+
+.checkout-address-card {
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: #fff;
+}
+
+.checkout-address-card:hover {
+  border-color: #0d6efd !important;
+  background: #f8faff;
+}
+
+.checkout-summary-card {
+  position: sticky;
+  top: 20px;
+  border-radius: 12px;
+}
+
+@media (max-width: 991px) {
+  .checkout-summary-card {
+    position: static;
+  }
+}
+
+.checkout-address-card {
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: #fff;
+}
+
+.checkout-address-card:hover {
+  border-color: #0d6efd !important;
+  background: #f8faff;
+}
+
+.checkout-summary-card {
+  position: sticky;
+  top: 20px;
+  border-radius: 12px;
+}
+
+@media (max-width: 991px) {
+  .checkout-summary-card {
+    position: static;
+  }
+}
+
